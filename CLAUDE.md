@@ -20,8 +20,7 @@ In QA mode, flag any code that doesn't match `DESIGN.md`.
 Plus Jakarta Sans + IBM Plex Mono via Google Fonts, Civic Blue `#1D63D1`, Verify Teal
 `#0E8C8C`). The original POC brand (Montserrat + `#2e97f2`) has been retired.
 
-Roadmap and review notes live in `PLAN.md` (approved /autoplan review: retrieval-first
-"Search the corpus" before AI synthesis) and `TODOS.md` (deferred scope). The "Ask the
+The plan is retrieval first: "Search the corpus" comes before AI synthesis. The "Ask the
 corpus" → "Search the corpus" rename and retiring the AI summary panel are part of the
 retrieval build (Increment 1–2), not the visual rebrand — the current page intentionally
 still showcases the AI panel as the "Coming, Phase 2" vision behind the demo gate.
